@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: project1
+
+springdoc:
+  swagger-ui:
+    path: /docs
